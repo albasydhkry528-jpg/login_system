@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* تصميم بطاقة تسجيل الدخول */
+.login-card, .welcome-card {
+    background-color: white;
+    border-radius: 20px;
+    padding: 40px 30px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.header {
+    margin-bottom: 30px;
+}
+
+.header i {
+    font-size: 70px;
+    color: #6a11cb;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    color: #333;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.welcome-header i {
+    color: #2575fc;
+}
+
+/* تنسيق النموذج */
+.form-group {
+    margin-bottom: 25px;
+    text-align: right;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+    font-size: 16px;
+}
+
+.form-group label i {
+    margin-left: 8px;
+    color: #6a11cb;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px 20px;
+    border: 2px solid #e1e1e1;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: all 0.3s;
+    background-color: #f9f9f9;
+}
+
+.form-group input:focus {
+    border-color: #6a11cb;
+    outline: none;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.1);
+}
+
+/* تنسيق الأزرار */
+.btn-login, .btn-logout {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+.btn-login:hover, .btn-logout:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(106, 17, 203, 0.3);
+}
+
+.btn-login:active, .btn-logout:active {
+    transform: translateY(-1px);
+}
+
+.btn-login i, .btn-logout i {
+    margin-left: 10px;
+    font-size: 20px;
+}
+
+/* رسالة الخطأ */
+.error-message {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    text-align: right;
+    border-right: 5px solid #c62828;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.error-message i {
+    margin-left: 10px;
+    font-size: 20px;
+}
+
+/* تنسيق صفحة الترحيب */
+.welcome-content {
+    margin: 30px 0;
+}
+
+.info-box {
+    background-color: #f8f9fa;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 30px;
+    border: 1px solid #e9ecef;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item i {
+    font-size: 24px;
+    color: #6a11cb;
+    width: 40px;
+    text-align: center;
+    margin-left: 15px;
+}
+
+.info-text {
+    flex-grow: 1;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+}
+
+.info-label {
+    font-size: 14px;
+    color: #6c757d;
+    margin-bottom: 5px;
+}
+
+.info-value {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+.actions {
+    margin-top: 30px;
+}
+
+.btn-logout {
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+}
+
+.btn-logout:hover {
+    box-shadow: 0 10px 20px rgba(255, 65, 108, 0.3);
+}
+
+/* تذييل الصفحة */
+.footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+/* التجاوب مع الشاشات الصغيرة */
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+   
+    .login-card, .welcome-card {
+        padding: 30px 20px;
+    }
+   
+    .header h1 {
+        font-size: 24px;
+    }
+   
+    .header i {
+        font-size: 60px;
+    }
+}
